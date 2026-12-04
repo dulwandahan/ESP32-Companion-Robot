@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="PEACH — Embedded Interactive Platform" width="100%" />
+  <img src="Assets/banner.svg" alt="PEACH — Embedded Interactive Platform" width="100%" />
 </p>
 
 <h1 align="center">PEACH | Embedded Interactive Platform</h1>
@@ -44,7 +44,7 @@ The interface uses a tile-based launcher, touch gestures and head-touch navigati
 
 ## Hardware architecture
 
-<p align="center"><img src="hardware/system-architecture.svg" alt="PEACH system architecture" width="100%" /></p>
+<p align="center"><img src="Hardware/system-architecture.svg" alt="PEACH system architecture" width="100%" /></p>
 
 | Component | Role | Interface |
 |---|---|---|
@@ -214,9 +214,6 @@ Project focus: embedded systems, hardware–software integration, resource-const
 
 Built using the Arduino ESP32 ecosystem, TFT_eSPI, XPT2046_Touchscreen, RTClib and TJpg_Decoder. Weather data is provided by Open-Meteo. AI-assisted development and documentation supported the iterative design process.
 
-## License
-
-No project license is asserted here. Refer to the repository's LICENSE file if one is added. Third-party libraries retain their respective licenses.
 
 ---
 <p align="center"><b>PEACH</b> · Embedded Interactive Platform</p>
